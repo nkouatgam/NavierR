@@ -1,0 +1,6 @@
+export("initialize_grid")
+export("build_rhs")
+export("solve_pressure")
+export("update_velocity")
+export("simulate_navier_stokes")
+export("visualize")

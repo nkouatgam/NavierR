@@ -1,0 +1,18 @@
+Package: NavierR
+Type: Package
+Title: 2D Navier-Stokes solver in R
+Version: 0.1.0
+Authors@R: person("NKOUATGAM", "Alimatou_Sadia",email = "nkouatgam658@gmail.com",
+      role = c("aut", "cre")
+    )
+Description: A simple numerical solver for the 2D incompressible Navier-Stokes equations using 
+    finite differences. Includes grid initialization, RHS construction, Poisson solver for 
+    pressure, velocity update, and visualization tools.
+License: MIT
+Impots: ggplot2
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
